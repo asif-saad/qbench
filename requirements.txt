@@ -1,0 +1,16 @@
+# Top-level pins. Full transitive lock: requirements-lock.txt
+# IQM's Qiskit adapter (iqm-client[qiskit]) requires qiskit<2.2, which fixes the Qiskit line.
+qiskit==2.1.2
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.45.1
+iqm-client[qiskit]==36.0.0
+openquantum-sdk==1.0.0
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.0
+matplotlib==3.11.2
+statsmodels==0.15.0
+pyyaml==6.0.3
+pyarrow==26.0.0
+python-dotenv==1.2.4
+pytest==9.2.0

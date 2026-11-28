@@ -1,0 +1,72 @@
+# Experiment configuration. Changing anything here after data collection has
+# started is a protocol change: record it in PROGRESS.md (Decisions).
+#
+# Bitstring convention: all bitstrings use Qiskit's counts order, i.e. the
+# rightmost character is classical bit 0 (= logical qubit 0).
+
+seeds:
+  transpile: 20261030        # seed_transpiler for every transpilation
+  circuit_order: 1103        # base seed; per-session order seed = base + session index
+  noisy_sim_base: 5000       # base seed per circuit; Aer derives per-repetition seeds (logged)
+  bootstrap: 42
+  matched_subsample: 2611   # cross-vendor shot-matched subsamples
+  rq3_resample: 3011        # RQ3 shot bootstrap; job x circuit i uses base + i
+
+transpile:
+  optimization_level: 1
+
+shots: 8192                  # default; may be reduced after the pilot
+# Per-provider override (author chose option A, 2026-11-01): IQM credits allow only
+# ~2 sessions at 8192, so Garnet runs 2048. Cross-vendor comparisons subsample IBM
+# counts to 2048 so both sides have the same shot noise.
+shots_by_provider:
+  ibm: 8192
+  iqm: 2048
+noisy_sim_repetitions: 20
+
+circuits:
+  ghz:
+    sizes: [3, 5, 8]
+  bv:
+    # size = total qubits including the ancilla; secret has size-1 bits
+    secrets:
+      4: "101"
+      6: "10110"
+      8: "1011011"
+  grover:
+    # ancilla-free (multi-controlled Z), optimal iterations floor(pi/4*sqrt(2^n))
+    marked:
+      3: "101"
+      4: "1011"
+      5: "10110"
+  qft_roundtrip:
+    inputs:
+      3: "101"
+      5: "10110"
+      7: "1011001"
+
+# Pilot (SPEC.md §7 step 1): two jobs per device at different shot counts, so the
+# per-job overhead and per-shot cost can be separated. Records go to data/raw/pilot/
+# (counted in the budget ledger, excluded from the study's sessions).
+pilot:
+  ibm:
+    circuits: [ghz_5, bv_6, qft_5, grover_4]
+    shots: [1024, 4096]
+  iqm:
+    circuits: [ghz_5, bv_6]
+    shots: [500, 2000]
+
+# Analysis settings (no effect on data collection; added 2026-11-02).
+analysis:
+  # Cross-vendor comparisons (device Friedman/Wilcoxon, rank stability) use the
+  # fidelity at a common shot count: mean over seeded subsamples without replacement.
+  comparison_shots: 2048
+  comparison_subsamples: 20
+  rq3:
+    shot_levels: [100, 250, 500, 1000, 2000, 4000, 8192]
+    resamples: 2000
+    target_half_width: 0.02
+  correction:                  # C2; both grids must contain 1.0 (the uncorrected simulator)
+    scales_2q: [0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 2.5, 3.0, 4.0]
+    scales_readout: [0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 3.0]
+    train_fraction: 0.5        # earliest sessions train, later ones are held out

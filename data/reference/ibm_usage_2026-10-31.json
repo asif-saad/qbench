@@ -1,0 +1,14 @@
+{
+  "instance_id": "<redacted: see IBM_QUANTUM_INSTANCE in .env>",
+  "plan_id": "850b21a7-71de-4e53-9441-1abdd202f35d",
+  "usage_consumed_seconds": 0,
+  "usage_consumed_ru": 0,
+  "usage_period": {
+    "start_time": "2026-10-03T21:41:57.271Z",
+    "end_time": "2026-10-31T21:41:57.271Z"
+  },
+  "usage_limit_seconds": 600,
+  "usage_limit_ru": 10.0002,
+  "usage_limit_reached": false,
+  "usage_remaining_seconds": 600
+}

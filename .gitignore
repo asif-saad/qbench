@@ -1,0 +1,31 @@
+# Secrets
+.env
+*.tokens.json
+sdk_key*.json
+
+# Environment
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.synctex.gz
+
+# NOTE: data/raw/*.json is intentionally NOT ignored (raw data is committed).
+
+# Mock/development output (is_mock=true); never committed
+data/mock/
+paper/main.pdf

@@ -1,0 +1,163 @@
+{
+ "device": "iqm_garnet",
+ "seed": 20261030,
+ "stats": {
+  "ghz_3": {
+   "transpiled_depth": 6,
+   "two_qubit_gate_count": 2,
+   "gate_count": 7,
+   "n_qubits_used": 3,
+   "layout": [
+    4,
+    3,
+    8
+   ]
+  },
+  "ghz_5": {
+   "transpiled_depth": 10,
+   "two_qubit_gate_count": 4,
+   "gate_count": 13,
+   "n_qubits_used": 5,
+   "layout": [
+    8,
+    3,
+    4,
+    9,
+    10
+   ]
+  },
+  "ghz_8": {
+   "transpiled_depth": 16,
+   "two_qubit_gate_count": 7,
+   "gate_count": 22,
+   "n_qubits_used": 8,
+   "layout": [
+    8,
+    3,
+    4,
+    9,
+    10,
+    5,
+    6,
+    11
+   ]
+  },
+  "bv_4": {
+   "transpiled_depth": 6,
+   "two_qubit_gate_count": 2,
+   "gate_count": 10,
+   "n_qubits_used": 4,
+   "layout": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "bv_6": {
+   "transpiled_depth": 7,
+   "two_qubit_gate_count": 3,
+   "gate_count": 13,
+   "n_qubits_used": 6,
+   "layout": [
+    1,
+    4,
+    8,
+    2,
+    0,
+    3
+   ]
+  },
+  "bv_8": {
+   "transpiled_depth": 16,
+   "two_qubit_gate_count": 8,
+   "gate_count": 28,
+   "n_qubits_used": 8,
+   "layout": [
+    1,
+    0,
+    12,
+    4,
+    8,
+    6,
+    2,
+    3
+   ]
+  },
+  "grover_3": {
+   "transpiled_depth": 79,
+   "two_qubit_gate_count": 45,
+   "gate_count": 114,
+   "n_qubits_used": 4,
+   "layout": [
+    0,
+    3,
+    1
+   ]
+  },
+  "grover_4": {
+   "transpiled_depth": 270,
+   "two_qubit_gate_count": 135,
+   "gate_count": 340,
+   "n_qubits_used": 4,
+   "layout": [
+    14,
+    8,
+    10,
+    9
+   ]
+  },
+  "grover_5": {
+   "transpiled_depth": 902,
+   "two_qubit_gate_count": 567,
+   "gate_count": 1469,
+   "n_qubits_used": 6,
+   "layout": [
+    14,
+    8,
+    13,
+    15,
+    12
+   ]
+  },
+  "qft_3": {
+   "transpiled_depth": 49,
+   "two_qubit_gate_count": 24,
+   "gate_count": 62,
+   "n_qubits_used": 3,
+   "layout": [
+    2,
+    7,
+    12
+   ]
+  },
+  "qft_5": {
+   "transpiled_depth": 92,
+   "two_qubit_gate_count": 76,
+   "gate_count": 191,
+   "n_qubits_used": 5,
+   "layout": [
+    16,
+    10,
+    11,
+    5,
+    6
+   ]
+  },
+  "qft_7": {
+   "transpiled_depth": 215,
+   "two_qubit_gate_count": 159,
+   "gate_count": 399,
+   "n_qubits_used": 7,
+   "layout": [
+    8,
+    1,
+    5,
+    2,
+    0,
+    4,
+    3
+   ]
+  }
+ }
+}

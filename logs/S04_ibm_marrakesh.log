@@ -1,0 +1,6 @@
+qiskit_runtime_service._discover_account:WARNING:2026-11-05 07:32:37,665: Loading account with the given token. A saved account will not be used.
+qiskit_runtime_service._discover_account:WARNING:2026-11-05 07:32:40,852: Loading account with the given token. A saved account will not be used.
+session S04: 12 circuits on ['ibm_marrakesh'], shots {'ibm_marrakesh': 8192}; order seed 1107; REAL
+  ibm_marrakesh: estimated ~33.7 s
+  ibm_marrakesh: IBM remaining 413 s
+  ibm_marrakesh: wrote data/raw/S04__ibm_marrakesh__dbm8b058mdtc73d7g53g.json

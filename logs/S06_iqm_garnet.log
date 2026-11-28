@@ -1,0 +1,4 @@
+session S06: 12 circuits on ['iqm_garnet'], shots {'iqm_garnet': 2048}; order seed 1109; REAL
+  iqm_garnet: estimated ~11.8 s = ~6.00 credits
+  iqm_garnet: IQM remaining ~6.50 credits (ledger)
+  iqm_garnet: wrote data/raw/S06__iqm_garnet__01a222b0-1946-751b-80e1-33b3fc029770.json

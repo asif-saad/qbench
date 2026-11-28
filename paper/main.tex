@@ -1,0 +1,160 @@
+% qbench paper skeleton (SPEC.md §12). IEEEtran conference mode, 4-6 pages.
+% Every number in Results must come from a file in results/; until then use \todo{}.
+% Citations: only real, verified references in refs.bib; placeholders as \todo{cite: ...}.
+\documentclass[conference]{IEEEtran}
+
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{url}
+
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\graphicspath{{figures/}}
+% Figure that shows a placeholder box until the PDF exists (make paper copies them).
+\newcommand{\fig}[1]{\IfFileExists{figures/#1.pdf}%
+  {\includegraphics[width=\columnwidth]{#1}}%
+  {\fbox{\parbox[c][4cm][c]{0.9\columnwidth}{\centering\todo{figure #1}}}}}
+
+\begin{document}
+
+\title{\todo{title}: Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions}
+
+\author{\IEEEauthorblockN{\todo{author}}
+\IEEEauthorblockA{\todo{affiliation}\\ \todo{email}}}
+
+\maketitle
+
+\begin{abstract}
+\todo{abstract, written last: question, setup in one sentence (devices, circuits, sessions), three headline results with numbers and CIs, data/code availability.}
+\end{abstract}
+
+\begin{IEEEkeywords}
+quantum computing, benchmarking, noise models, calibration drift
+\end{IEEEkeywords}
+
+% ------------------------------------------------------------------
+\section{Introduction}
+\todo{the problem: calibration-based noisy simulators are used to predict how circuits will run on hardware; how well they do, and how stable hardware results are over time, is rarely measured on several vendors at once.}
+
+\todo{the gap this paper addresses, with citations to prior benchmarking and noise-model validation work.}
+
+Contributions:
+\begin{itemize}
+  \item \todo{RQ1: where the calibration-based simulator matches hardware and where it breaks down, by circuit family, width and depth.}
+  \item \todo{RQ2: session-to-session variation on each device and whether the device ranking changes.}
+  \item \todo{C1: a calibration-only score (ESP) evaluated as a predictor of observed fidelity, against simple baselines.}
+  \item \todo{C2: a two-parameter error-rate correction of the simulator, tested on held-out later sessions.}
+  \item An open dataset of raw counts with the calibration snapshot of every job, and the code to reproduce all results \todo{repository / DOI}.
+\end{itemize}
+
+% ------------------------------------------------------------------
+\section{Related Work}
+% Draft from the papers' abstracts; author to check each characterisation.
+\textit{Cross-device benchmarking.} Linke et al.\ ran identical algorithms on a superconducting and a trapped-ion five-qubit device and found that circuits needing more connectivity benefit from the better-connected system~\cite{linke2017comparison}; Murali et al.\ extended such full-stack comparisons across several real systems~\cite{murali2019fullstack}. Single-number and volumetric metrics include quantum volume~\cite{cross2019qv} and the capability measurements of Proctor et al., which showed that error rates inferred from random circuits do not predict the performance of structured programs~\cite{proctor2022measuring}. Application-level suites such as SupermarQ~\cite{tomesh2022supermarq}, QASMBench~\cite{li2023qasmbench} and the QED-C application-oriented benchmarks~\cite{lubinski2023application} map fidelity against circuit width and depth on several platforms. Resch and Karpuzcu discuss why noise makes such benchmarking difficult~\cite{resch2021benchmarking}. These works compare devices; we compare each device with a simulator built from its own calibration at the time of the run.
+
+\textit{Calibration-based prediction.} Error rates vary across qubits and links, and calibration data has been used to guide qubit allocation and movement~\cite{tannu2019notall} and error-aware compilation, where a single-number gate-fidelity metric was found to be a useful but imperfect guide~\cite{nishio2020extracting}. Georgopoulos et al.\ built a noise model from calibrated error rates, compared it with an IBM device and other noise models, and tuned its parameters to approach the hardware~\cite{georgopoulos2021modelling}. Our C1 and C2 test a calibration score and a simple error-rate rescaling on held-out later sessions and across two vendors.
+
+\textit{Drift.} Errors fluctuate over time; Proctor et al.\ give a spectral method to detect and track drift in time-series data from quantum processors~\cite{proctor2020drift}, and Dasgupta and Humble assess temporal and spatial stability of an IBM device through histogram similarity~\cite{dasgupta2020stability}. We measure drift at the level of application circuits over \todo{n} sessions on three current devices, together with the calibration captured for each run.
+
+% ------------------------------------------------------------------
+\section{Setup}
+
+\subsection{Devices}
+Two IBM Heron r2 processors (\texttt{ibm\_marrakesh}, \texttt{ibm\_kingston}; 156 qubits, heavy-hex coupling, native two-qubit gate CZ) accessed through the IBM Quantum Open Plan, and IQM Garnet (20 qubits, square lattice, native gates PRX and CZ) accessed through IQM Resonance. All runs used free-tier allowances (IBM: 600\,s of QPU time per rolling 28 days; IQM: 30 credits per month). \todo{one sentence on why trapped-ion devices were not included (free-tier reach).}
+
+\subsection{Circuits}
+Four families at three sizes each (Table~\ref{tab:setup}): GHZ (Hadamard plus a linear CNOT chain), Bernstein--Vazirani with a fixed secret (size includes the ancilla), Grover with a fixed marked state and the optimal number of iterations, and a QFT round trip (fixed basis state, QFT, inverse QFT), which turns the noise-insensitive uniform output of a plain QFT into a deterministic one. Ideal distributions come from exact statevector simulation. \todo{one sentence on why these circuits (well known, known ideal output, span of depth and two-qubit count).}
+
+\begin{table}[t]
+\caption{Experimental setup}
+\label{tab:setup}
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+Item & IBM (Marrakesh, Kingston) & IQM Garnet \\
+\midrule
+Circuits & \multicolumn{2}{l}{GHZ 3/5/8, BV 4/6/8, Grover 3/4/5, QFT 3/5/7} \\
+Shots per circuit & 8192 & 2048 \\
+Sessions & \todo{n} & \todo{n} \\
+Dates & \multicolumn{2}{l}{\todo{first -- last session, 2026}} \\
+Two-qubit gates & \todo{range} & \todo{range} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Protocol}
+All circuits are transpiled with Qiskit's~\cite{javadi2024qiskit} preset pass manager at optimization level~1 and a fixed transpiler seed; the same settings work unchanged on the IQM target. Layout and transpiled circuit are stored for every job. In each session the twelve circuits run as one job per device, in a random order drawn from a logged seed. Immediately before submission the device calibration is captured and stored with the job. IBM runs 8192 shots; IQM runs 2048 because of its smaller allowance, and comparisons across vendors subsample IBM counts to 2048 shots. Sessions are spread over days and times of day \todo{list slots}. \todo{how queue time is separated from drift: the calibration snapshot and the execution timestamp are recorded per job.}
+
+\subsection{Simulators}
+The noisy simulator is Qiskit Aer's density-matrix method with a noise model built from the stored snapshot of that session (\texttt{NoiseModel.from\_backend\_properties}): depolarizing gate error plus thermal relaxation over each gate's duration, and per-qubit readout error. IQM calibration data (randomized-benchmarking fidelities, $T_1$, echo $T_2$, readout assignment errors, gate durations) is rewritten into the same form, so both vendors use one recipe. IBM Heron calibration lists the measurement as a gate whose error equals the readout error; we drop that entry so readout error is applied once. Each simulation uses the transpiled circuit as submitted, the same shot count, and 20 seeded repetitions.
+
+\subsection{Metrics and statistics}
+The primary metric is the Hellinger fidelity $F=\big(\sum_x \sqrt{p_x q_x}\big)^2$ between the observed and the ideal distribution; we also report total variation distance and the success probability of the target bitstring. The prediction gap is $F_{\mathrm{hw}}-F_{\mathrm{sim}}$. The estimated success probability (ESP) is the product of $(1-\epsilon_g)$ over all non-virtual gates and $(1-\epsilon_r)$ over measured qubits, from the session's snapshot. Means carry percentile bootstrap 95\% CIs (10{,}000 resamples); tests are non-parametric (Kruskal--Wallis and Friedman, Wilcoxon signed-rank post hoc) with Holm correction and effect sizes.
+
+% ------------------------------------------------------------------
+\section{Results}
+
+\subsection{RQ1: Prediction gap}
+\todo{main result in two or three sentences, with numbers and CIs from results/tables/rq1\_prediction\_gap.csv.}
+
+\begin{figure}[t]
+\centering
+\fig{fig1_predicted_vs_observed}
+\caption{Predicted (calibration-based noisy simulator) vs.\ observed Hellinger fidelity, one point per circuit and session, by device. Dashed: $y=x$. \todo{n points}}
+\label{fig:main}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\fig{fig2_fidelity_vs_2q}
+\caption{Observed fidelity vs.\ two-qubit gate count after transpilation, by family and device. Points: mean over sessions; bars: session range.}
+\label{fig:twoq}
+\end{figure}
+
+\todo{Table: gap per family and size with CIs (results/tables/rq1\_prediction\_gap.csv).}
+
+\subsection{RQ2: Drift across sessions}
+\todo{CV per device, session tests, rank stability, calibration-drift correlation (results/tables/rq2\_*.csv).}
+
+\begin{figure}[t]
+\centering
+\fig{fig3_drift}
+\caption{Fidelity across sessions relative to each circuit's own mean, per device. Grey: individual circuits; coloured: median.}
+\label{fig:drift}
+\end{figure}
+
+\subsection{C1: Predictive score}
+\todo{Spearman and leave-one-session-out MAE / $R^2$ for ESP, the simulator and the baselines (results/tables/c1\_score\_evaluation.csv).}
+
+\begin{figure}[t]
+\centering
+\fig{fig4_esp_vs_observed}
+\caption{Estimated success probability (ESP) from calibration vs.\ observed fidelity.}
+\label{fig:esp}
+\end{figure}
+
+\subsection{C2: Simulator correction}
+\todo{fitted scales per device and held-out gap before / after (results/tables/c2\_correction.csv); state plainly if it does not help.}
+
+\subsection{RQ3: Shots (if space allows)}
+\todo{shots needed for $\pm 0.02$ and the $1/\sqrt{N}$ comparison (results/tables/rq3\_shots\_summary.csv, Fig.~5).}
+
+\todo{Table: statistical tests with effect sizes and Holm-corrected p-values.}
+
+% ------------------------------------------------------------------
+\section{Discussion and Limitations}
+\todo{what the results imply for using calibration-based simulators.}
+\todo{limitations: snapshot of one month and specific device versions; small number of sessions; free-tier shot budget on IQM; one transpilation setting.}
+
+\section{Conclusion}
+\todo{a few lines.}
+
+\section*{Data and Code Availability}
+Raw job records (counts, transpiled circuits, layouts, calibration snapshots, timestamps), processed tables and all code are available at \todo{repository URL and Zenodo DOI}.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,69 @@
+# Devices and provider settings. Add or disable devices here; no code changes needed.
+# `enabled: false` keeps a device on file without including it in sessions.
+# Mock devices (provider fake_ibm / fake_iqm) are local simulators for pipeline
+# development only; everything they produce carries is_mock=true.
+
+providers:
+  ibm:
+    channel: ibm_quantum_platform
+    token_env: IBM_QUANTUM_TOKEN
+    instance_env: IBM_QUANTUM_INSTANCE
+    budget_seconds: 600            # Open Plan: QPU seconds per rolling 28 days
+  iqm:
+    url: https://resonance.meetiqm.com/
+    token_env: IQM_TOKEN           # read by iqm-client itself; never passed explicitly
+    budget_credits: 30             # Starter tier: 30 per calendar month; unused credits expire at month end
+    credits_per_second: 0.5        # Resonance pay-as-you-go price (dashboard, 2026-10-30)
+    ceil_seconds_per_job: true     # billing rounds each job's execution time up to whole seconds
+                                   # (pilot 2026-10-31: 0.556 s + 1.447 s billed as 3 s = 1.50 credits)
+    budget_period_start: "2026-11-01"  # current month's credits; ledger counts from here
+
+# qpu_estimate (per device): seconds = per_job_s + per_shot_s * circuits * shots.
+# null until measured by the pilot; the budget guard refuses real submissions while null.
+
+devices:
+  ibm_fez:
+    provider: ibm
+    backend: ibm_fez
+    enabled: false                 # dropped 2026-11-01: 1,043-job queue; replaced by ibm_marrakesh
+    qpu_estimate: {per_job_s: null, per_shot_s: null}
+  ibm_kingston:
+    provider: ibm
+    backend: ibm_kingston
+    enabled: true
+    qpu_estimate: {per_job_s: 1.667, per_shot_s: 3.255e-4}  # Marrakesh fit (same Heron r2); Kingston pilot 3 s @ 4096 shots matches
+  ibm_marrakesh:
+    provider: ibm
+    backend: ibm_marrakesh
+    enabled: true                  # replaced ibm_fez 2026-11-01 (author)
+    qpu_estimate: {per_job_s: 1.667, per_shot_s: 3.255e-4}  # pilot 2026-11-01: 3 s @ 4096, 7 s @ 16384 total shots
+  iqm_garnet:
+    provider: iqm
+    backend: garnet
+    enabled: true
+    qpu_estimate: {per_job_s: 0.259, per_shot_s: 4.70e-4}  # S01 2026-11-01: full suite 11.80 s @ 12x2048 (pilot ghz/bv-only slope 2.97e-4 underestimated deep circuits)
+  iqm_emerald:
+    provider: iqm
+    backend: emerald
+    enabled: false                 # dropped for budget (2026-10-30)
+    qpu_estimate: {per_job_s: null, per_shot_s: null}
+  iqm_sirius:
+    provider: iqm
+    backend: sirius
+    enabled: false                 # dropped for budget (2026-10-30)
+    qpu_estimate: {per_job_s: null, per_shot_s: null}
+
+  # Local mocks. qiskit-ibm-runtime 0.45.1 ships no FakeKingston, so FakeMarrakesh
+  # stands in as the second Heron r2 device.
+  mock_fez:
+    provider: fake_ibm
+    backend: FakeFez
+    enabled: true
+  mock_marrakesh:
+    provider: fake_ibm
+    backend: FakeMarrakesh
+    enabled: true
+  mock_garnet:
+    provider: fake_iqm
+    backend: IQMFakeGarnet
+    enabled: true

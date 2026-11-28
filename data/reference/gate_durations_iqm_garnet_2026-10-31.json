@@ -1,0 +1,3408 @@
+{
+ "calibration_set_id": "6b25f5e1-f89b-4273-9ccf-40ede44148ac",
+ "note": "gates.*.duration observations from the calibration set (read-only fetch 2026-10-31)",
+ "observations": [
+  {
+   "dut_field": "gates.measure.constant.QB1.duration",
+   "value": 3.64e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812492,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB2.duration",
+   "value": 5.56e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812504,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB3.duration",
+   "value": 4.44e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812516,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB4.duration",
+   "value": 2.68e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812528,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB5.duration",
+   "value": 5.56e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812540,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB6.duration",
+   "value": 4.12e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812552,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB7.duration",
+   "value": 5.56e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812564,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB8.duration",
+   "value": 4.76e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812576,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB9.duration",
+   "value": 5.08e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812588,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB10.duration",
+   "value": 3.16e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812600,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB11.duration",
+   "value": 4.84e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812612,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB12.duration",
+   "value": 4.92e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812624,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB13.duration",
+   "value": 2.04e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812636,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB14.duration",
+   "value": 4.2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812648,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB15.duration",
+   "value": 4.92e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812660,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB16.duration",
+   "value": 5.56e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812672,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB17.duration",
+   "value": 4.2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812684,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB18.duration",
+   "value": 3.16e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812696,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB19.duration",
+   "value": 5.24e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812708,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.constant.QB20.duration",
+   "value": 5.24e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812720,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB1.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812732,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB2.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812745,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB3.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812758,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB4.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812771,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB5.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812784,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB6.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812797,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB7.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812810,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB8.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812823,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB9.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812836,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB10.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812849,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB11.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812862,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB12.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812875,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB13.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812888,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB14.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812901,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB15.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812914,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB16.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812927,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB17.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812940,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB18.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812953,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB19.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812966,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure.fast_constant.QB20.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812979,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB1.duration",
+   "value": 1.68e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28812992,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB2.duration",
+   "value": 1.2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813004,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB3.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813016,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB4.duration",
+   "value": 1.52e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813028,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB5.duration",
+   "value": 8.8e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813040,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB6.duration",
+   "value": 1.16e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813052,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB7.duration",
+   "value": 1.68e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813064,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB8.duration",
+   "value": 1.48e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813076,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB9.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813088,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB10.duration",
+   "value": 9.2e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813100,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB11.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813112,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB12.duration",
+   "value": 3.44e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813124,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB13.duration",
+   "value": 9.2e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813136,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB14.duration",
+   "value": 1.8e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813148,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB15.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813160,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB16.duration",
+   "value": 1.28e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813172,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB17.duration",
+   "value": 3e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813184,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB18.duration",
+   "value": 2e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813196,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB19.duration",
+   "value": 3.96e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813208,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_fidelity.constant.QB20.duration",
+   "value": 1.72e-07,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813220,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_012.constant.QB1.duration",
+   "value": 3.64e-07,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813232,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_012.constant.QB3.duration",
+   "value": 4.44e-07,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813244,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_012.constant.QB4.duration",
+   "value": 2.68e-07,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813256,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_012.constant.QB7.duration",
+   "value": 5.56e-07,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813268,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_012.constant.QB9.duration",
+   "value": 5.08e-07,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813280,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.measure_012.constant.QB14.duration",
+   "value": 4.2e-07,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813292,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB1.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813304,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB2.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813312,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB3.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813320,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB4.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813328,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB5.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813336,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB6.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813344,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB7.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813352,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB8.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813360,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB9.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813368,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB10.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813376,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB11.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813384,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB12.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813392,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB13.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813400,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB14.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813408,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB15.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813416,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB16.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813424,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB17.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813432,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB18.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813440,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB19.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813448,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx.drag_crf_sx.QB20.duration",
+   "value": 1.6e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813456,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB1.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813464,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB2.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813470,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB3.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813476,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB4.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813482,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB5.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813488,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB6.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813494,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB7.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813500,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB8.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813506,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB9.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813512,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB10.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813518,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB11.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813524,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB12.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813530,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB13.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813536,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB14.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813542,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB15.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813548,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB16.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813554,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB17.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813560,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB18.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813566,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB19.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813572,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.prx_12.modulated_drag_crf.QB20.duration",
+   "value": 4e-08,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813578,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB2__QB1.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813584,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB2__QB5.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813601,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB4__QB1.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813618,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB4__QB3.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813635,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB4__QB5.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813652,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB4__QB9.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813669,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB6__QB5.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813686,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB6__QB7.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813703,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB6__QB11.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813720,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB8__QB3.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813737,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB8__QB9.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813754,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB8__QB13.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813771,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB10__QB5.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813788,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB10__QB9.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813805,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB10__QB11.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813822,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB10__QB15.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813839,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB12__QB7.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813856,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB12__QB11.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813873,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB12__QB17.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813890,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB14__QB9.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813907,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB14__QB13.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813924,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB14__QB15.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813941,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB14__QB18.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813958,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB16__QB11.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813975,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB16__QB15.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28813992,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB16__QB17.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814009,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB16__QB20.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814026,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB19__QB15.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814043,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB19__QB18.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814060,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.cz.slepian_crf.QB19__QB20.duration",
+   "value": 4e-08,
+   "unit": "",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814077,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-10-15.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814094,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB15.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814095,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB8.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814096,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB7.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814097,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-14-18.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814098,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB11.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814099,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-5-6.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814100,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-7-12.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814101,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB3.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814102,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB19.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814103,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.PL-2.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814104,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB16.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814105,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-1-2.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814106,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-2-5.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814107,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-5-10.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814108,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB14.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814109,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-9-14.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814110,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-10-11.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814111,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-19-20.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814112,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-4-5.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814113,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-11-16.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814114,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB9.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814115,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB2.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814116,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB18.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814117,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-6-7.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814118,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-15-19.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814119,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB4.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814120,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB1.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814121,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB17.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814122,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-11-12.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814123,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-9-10.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814124,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-16-20.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814125,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB20.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814126,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-3-4.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814127,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-8-9.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814128,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-8-13.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814129,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-1-4.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814130,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-13-14.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814131,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB6.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814132,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-3-8.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814133,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB10.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814134,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-15-16.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814135,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.PL-3.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814136,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-4-9.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814137,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB5.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814138,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-6-11.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814139,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-18-19.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814140,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB12.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814141,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-12-17.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814142,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-14-15.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814143,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.PL-1.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814144,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.TC-16-17.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814145,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  },
+  {
+   "dut_field": "gates.reset_wait.reset_wait.QB13.duration",
+   "value": 0.000298,
+   "unit": "s",
+   "uncertainty": null,
+   "invalid": false,
+   "dut_label": "M194_F0W2114_P08_B15",
+   "source": {
+    "type": "source_not_loaded"
+   },
+   "tags": [
+    "tags_not_loaded"
+   ],
+   "observation_id": 28814146,
+   "created_timestamp": "2026-10-31T16:38:56.610135",
+   "modified_timestamp": "2026-10-31T16:38:56.610135",
+   "observation_set_ids": []
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+test,statistic,p,effect,effect_name,n_blocks,n_devices
+friedman,88.69444444444434,5.498523697980625e-20,0.615933641975308,kendalls_w,72,3

@@ -1,0 +1,117 @@
+qiskit_runtime_service._discover_account:WARNING:2026-11-05 07:32:37,665: Loading account with the given token. A saved account will not be used.
+qiskit_runtime_service._discover_account:WARNING:2026-11-05 07:32:40,650: Loading account with the given token. A saved account will not be used.
+session S04: 12 circuits on ['ibm_kingston'], shots {'ibm_kingston': 8192}; order seed 1107; REAL
+  ibm_kingston: estimated ~33.7 s
+  ibm_kingston: IBM remaining 413 s
+Traceback (most recent call last):
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/socket.py", line 978, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/connection.py", line 246, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='quantum.cloud.ibm.com', port=443): Failed to resolve 'quantum.cloud.ibm.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 886, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 886, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 886, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  [Previous line repeated 1 more time]
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/qiskit_ibm_runtime/api/session.py", line 126, in increment
+    return super().increment(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='quantum.cloud.ibm.com', port=443): Max retries exceeded with url: /api/v1/jobs/dbm8b0674qds73drqleg?exclude_params=true (Caused by NameResolutionError("HTTPSConnection(host='quantum.cloud.ibm.com', port=443): Failed to resolve 'quantum.cloud.ibm.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/qiskit_ibm_runtime/api/session.py", line 326, in request
+    response = super().request(method, final_url, headers=headers, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='quantum.cloud.ibm.com', port=443): Max retries exceeded with url: /api/v1/jobs/dbm8b0674qds73drqleg?exclude_params=true (Caused by NameResolutionError("HTTPSConnection(host='quantum.cloud.ibm.com', port=443): Failed to resolve 'quantum.cloud.ibm.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/asifsaad/Downloads/qbench/scripts/submit_session.py", line 115, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/scripts/submit_session.py", line 108, in main
+    path = run_job(adapter, suite, shots[d], args.session_id, order_seed,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/src/qbench/run.py", line 144, in run_job
+    return _complete(adapter, job, partial, out_dir, pending)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/src/qbench/run.py", line 157, in _complete
+    job = adapter.wait(job)
+          ^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/src/qbench/backends.py", line 196, in wait
+    if job.in_final_state():
+       ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/qiskit_ibm_runtime/runtime_job_v2.py", line 196, in in_final_state
+    return self.status() in self.JOB_FINAL_STATES
+           ^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/qiskit_ibm_runtime/runtime_job_v2.py", line 162, in status
+    self._set_status_and_error_message()
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/qiskit_ibm_runtime/base_runtime_job.py", line 201, in _set_status_and_error_message
+    response = self._api_client.job_get(job_id=self.job_id())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/qiskit_ibm_runtime/api/clients/runtime.py", line 108, in job_get
+    response = self._api.program_job(job_id).get(exclude_params=exclude_params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/qiskit_ibm_runtime/api/rest/program_job.py", line 58, in get
+    return self.session.get(
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/asifsaad/Downloads/qbench/.venv/lib/python3.12/site-packages/qiskit_ibm_runtime/api/session.py", line 355, in request
+    raise RequestsApiError(message, status_code) from ex
+qiskit_ibm_runtime.api.exceptions.RequestsApiError: 'HTTPSConnectionPool(host=\'quantum.cloud.ibm.com\', port=443): Max retries exceeded with url: /api/v1/jobs/dbm8b0674qds73drqleg?exclude_params=true (Caused by NameResolutionError("HTTPSConnection(host=\'quantum.cloud.ibm.com\', port=443): Failed to resolve \'quantum.cloud.ibm.com\' ([Errno 8] nodename nor servname provided, or not known)"))'
