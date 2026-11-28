@@ -67,6 +67,6 @@ analysis:
     resamples: 2000
     target_half_width: 0.02
   correction:                  # C2; both grids must contain 1.0 (the uncorrected simulator)
-    scales_2q: [0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 2.5, 3.0, 4.0]
+    scales_2q: [0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0, 6.0]  # 5, 6 added 2026-11-28 (Marrakesh fit at 4.0 edge)
     scales_readout: [0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 3.0]
     train_fraction: 0.5        # earliest sessions train, later ones are held out
