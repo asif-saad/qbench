@@ -17,7 +17,7 @@ import sys
 import warnings
 
 from qbench.backends import REPO_ROOT, enabled_devices, get_adapter, load_devices
-from qbench.budget import check, estimate_job, ledger_seconds, session_already_run
+from qbench.budget import check, estimate_job, ledger_seconds, period_start, session_already_run
 from qbench.circuits import build_suite, load_config
 from qbench.run import MOCK_RAW_DIR, RAW_DIR, run_job
 
@@ -94,7 +94,7 @@ def main(argv: list[str] | None = None) -> int:
             remaining_s, remaining_c = usage["usage_remaining_seconds"], None
             print(f"  {d}: IBM remaining {remaining_s} s")
         else:
-            spent = ledger_seconds(RAW_DIR, dev["provider"], prov.get("budget_period_start"),
+            spent = ledger_seconds(RAW_DIR, dev["provider"], period_start(prov),
                                    ceil_per_job=prov.get("ceil_seconds_per_job", False))
             remaining_s = None
             remaining_c = prov["budget_credits"] - spent * prov["credits_per_second"]

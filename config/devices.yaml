@@ -16,7 +16,8 @@ providers:
     credits_per_second: 0.5        # Resonance pay-as-you-go price (dashboard, 2026-10-30)
     ceil_seconds_per_job: true     # billing rounds each job's execution time up to whole seconds
                                    # (pilot 2026-10-31: 0.556 s + 1.447 s billed as 3 s = 1.50 credits)
-    budget_period_start: "2026-11-01"  # current month's credits; ledger counts from here
+    budget_period: calendar_month  # ledger counts from the 1st of the current UTC month (2026-11-28)
+    budget_period_start: "2026-11-01"  # fallback only, used if budget_period is removed
 
 # qpu_estimate (per device): seconds = per_job_s + per_shot_s * circuits * shots.
 # null until measured by the pilot; the budget guard refuses real submissions while null.

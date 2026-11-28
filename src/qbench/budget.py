@@ -74,6 +74,20 @@ def effective_qpu_seconds(record: dict, amendments: dict[str, float]) -> float |
     return amendments.get(record.get("job_id"), record.get("qpu_seconds"))
 
 
+def period_start(provider_cfg: dict, now=None) -> str | None:
+    """Start of the current credit period (ISO date, UTC).
+
+    `budget_period: calendar_month` (IQM: credits expire at month end) gives the first
+    day of the current UTC month; otherwise the fixed `budget_period_start`, if any.
+    """
+    if provider_cfg.get("budget_period") == "calendar_month":
+        from datetime import datetime, timezone
+
+        now = now or datetime.now(timezone.utc)
+        return f"{now.year:04d}-{now.month:02d}-01"
+    return provider_cfg.get("budget_period_start")
+
+
 def ledger_seconds(raw_dir: Path, provider: str, since_utc: str | None = None,
                    ceil_per_job: bool = False) -> float:
     """QPU seconds in real raw records for a provider, pilot included (optionally since a date).

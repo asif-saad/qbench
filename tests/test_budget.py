@@ -6,7 +6,8 @@ from pathlib import Path
 
 import pytest
 
-from qbench.budget import Estimate, check, estimate_job, ledger_seconds, session_already_run
+from qbench.budget import (Estimate, check, estimate_job, ledger_seconds, period_start,
+                           session_already_run)
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "scripts"))
 from pilot import fit  # noqa: E402
@@ -70,3 +71,11 @@ def test_iqm_ceil_billing(tmp_path):
         (tmp_path / f"P__iqm_garnet__{jid}.json").write_text(json.dumps(
             {"job_id": jid, "provider": "iqm", "is_mock": False, "qpu_seconds": sec}))
     assert ledger_seconds(tmp_path, "iqm", ceil_per_job=True) * 0.5 == 1.5  # dashboard: -1.50
+
+
+def test_period_start_calendar_month():
+    from datetime import datetime, timezone
+    now = datetime(2026, 12, 1, 16, 0, tzinfo=timezone.utc)
+    assert period_start({"budget_period": "calendar_month"}, now) == "2026-12-01"
+    assert period_start({"budget_period_start": "2026-11-01"}, now) == "2026-11-01"
+    assert period_start({}, now) is None
