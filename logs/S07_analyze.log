@@ -1,0 +1,4 @@
+.venv/bin/python scripts/analyze.py
+252 rows (7 sessions, 3 devices, mock=False)
+tables -> results/tables: rq1_prediction_gap, rq2_drift, rq2_session_tests, rq2_device_friedman, rq2_device_posthoc, rq2_rank_stability, rq2_calibration_correlation, c1_score_evaluation, rq3_shot_curves, rq3_shots_summary, c2_correction
+figures -> results/figures/fig1_predicted_vs_observed.pdf, results/figures/fig2_fidelity_vs_2q.pdf, results/figures/fig3_drift.pdf, results/figures/fig4_esp_vs_observed.pdf, results/figures/fig5_shots.pdf
