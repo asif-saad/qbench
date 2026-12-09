@@ -178,7 +178,7 @@ def shots_curve(curves: pd.DataFrame, path: Path, target: float) -> Path:
 
 def _save(fig, path: Path) -> Path:
     path.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(path)
+    fig.savefig(path, metadata={"CreationDate": None})  # no timestamp: identical bytes on rerun
     plt.close(fig)
     return path
 

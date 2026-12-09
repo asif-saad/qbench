@@ -81,8 +81,23 @@ def queue_times(raw_dir) -> pd.DataFrame:
         r = json.loads(path.read_text())
         if r.get("is_mock"):
             continue
-        rows.append({"device_id": path.name.split("__")[1], "queue_time_s": r.get("queue_time_s")})
+        rows.append({"device_id": path.name.split("__")[1], "session_id": r["session_id"],
+                     "queue_time_s": r.get("queue_time_s"),
+                     "submit_time_utc": r["submit_time_utc"]})
     return pd.DataFrame(rows)
+
+
+def uniform_floor(exp: dict) -> list[tuple[str, float]]:
+    """Hellinger fidelity a fully mixed (uniform) output would score against each ideal output."""
+    from qbench.circuits import build_suite, ideal_distribution
+
+    out = []
+    for b in build_suite(exp):
+        p = ideal_distribution(b.circuit)
+        n = len(next(iter(p)))
+        out.append((f"uniform_fidelity_{b.circuit_id}",
+                    sum((v / 2 ** n) ** 0.5 for v in p.values()) ** 2))
+    return out
 
 
 def gap_table(gap: pd.DataFrame) -> str:
@@ -161,6 +176,13 @@ def main() -> int:
         s = q[q["device_id"] == dev]["queue_time_s"].dropna()
         extra += [(f"{dev}_queue_s_min", s.min()), (f"{dev}_queue_s_max", s.max()),
                   (f"{dev}_queue_s_median", s.median())]
+    qs = q["queue_time_s"].dropna()
+    extra += [("jobs", len(q)), ("jobs_queue_under_60s", int((qs < 60).sum())),
+              ("jobs_queue_over_1h", int((qs > 3600).sum())), ("queue_s_max", qs.max())]
+    t = pd.to_datetime(q["submit_time_utc"], format="ISO8601")
+    spread = t.groupby(q["session_id"]).agg(lambda x: (x.max() - x.min()).total_seconds())
+    extra += [("max_submit_spread_within_session_s", spread.max())]
+    extra += uniform_floor(exp)
     out = pd.concat([out, pd.DataFrame(extra, columns=["key", "value"])], ignore_index=True)
     out.to_csv(tables / "paper_summary.csv", index=False)
     tex = REPO_ROOT / "paper" / "tables"
