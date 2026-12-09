@@ -56,7 +56,7 @@ Contributions:
 
 \textit{Calibration-based prediction.} Error rates vary across qubits and links, and calibration data has been used to guide qubit allocation and movement~\cite{tannu2019notall} and error-aware compilation, where a single-number gate-fidelity metric was found to be a useful but imperfect guide~\cite{nishio2020extracting}. Georgopoulos et al.\ built a noise model from calibrated error rates, compared it with an IBM device and other noise models, and tuned its parameters to approach the hardware~\cite{georgopoulos2021modelling}. Our C1 and C2 test a calibration score and a simple error-rate rescaling on held-out later sessions and across two vendors.
 
-\textit{Drift.} Errors fluctuate over time; Proctor et al.\ give a spectral method to detect and track drift in time-series data from quantum processors~\cite{proctor2020drift}, and Dasgupta and Humble assess temporal and spatial stability of an IBM device through histogram similarity~\cite{dasgupta2020stability}. We measure drift at the level of application circuits over \todo{n} sessions on three current devices, together with the calibration captured for each run.
+\textit{Drift.} Errors fluctuate over time; Proctor et al.\ give a spectral method to detect and track drift in time-series data from quantum processors~\cite{proctor2020drift}, and Dasgupta and Humble assess temporal and spatial stability of an IBM device through histogram similarity~\cite{dasgupta2020stability}. We measure drift at the level of application circuits over seven sessions on three current devices, together with the calibration captured for each run.
 
 % ------------------------------------------------------------------
 \section{Setup}
@@ -77,15 +77,15 @@ Item & IBM (Marrakesh, Kingston) & IQM Garnet \\
 \midrule
 Circuits & \multicolumn{2}{l}{GHZ 3/5/8, BV 4/6/8, Grover 3/4/5, QFT 3/5/7} \\
 Shots per circuit & 8192 & 2048 \\
-Sessions & \todo{n} & \todo{n} \\
-Dates & \multicolumn{2}{l}{\todo{first -- last session, 2026}} \\
-Two-qubit gates & \todo{range} & \todo{range} \\
+Sessions & 7 & 7 \\
+Dates & \multicolumn{2}{l}{1 Nov -- 5 Dec 2026} \\
+Two-qubit gates & 2--558 & 2--567 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \subsection{Protocol}
-All circuits are transpiled with Qiskit's~\cite{javadi2024qiskit} preset pass manager at optimization level~1 and a fixed transpiler seed; the same settings work unchanged on the IQM target. Layout and transpiled circuit are stored for every job. In each session the twelve circuits run as one job per device, in a random order drawn from a logged seed. Immediately before submission the device calibration is captured and stored with the job. IBM runs 8192 shots; IQM runs 2048 because of its smaller allowance, and comparisons across vendors subsample IBM counts to 2048 shots. Sessions are spread over days and times of day \todo{list slots}. \todo{how queue time is separated from drift: the calibration snapshot and the execution timestamp are recorded per job.}
+All circuits are transpiled with Qiskit's~\cite{javadi2024qiskit} preset pass manager at optimization level~1 and a fixed transpiler seed; the same settings work unchanged on the IQM target. Layout and transpiled circuit are stored for every job. In each session the twelve circuits run as one job per device, in a random order drawn from a logged seed. Immediately before submission the device calibration is captured and stored with the job. IBM runs 8192 shots; IQM runs 2048 because of its smaller allowance, and comparisons across vendors subsample IBM counts to 2048 shots. Seven sessions ran between 1~November and 5~December 2026 at different days and times of day (US Central time): Sunday 09:20, Monday 14:20, Tuesday 19:38, Thursday 07:32, Saturday 20:38, Saturday 09:03 and Saturday 07:58. All three devices were submitted to within two minutes of each other in every session. Each job stores its submission, start and end times next to the calibration snapshot, so queue time is measured rather than mixed into drift: median queue times were 39\,s (Kingston), 2\,s (Marrakesh) and 1\,s (Garnet), with a maximum of 5.5\,h (Kingston). At submission, the latest calibration was 0.2--1.3\,h old on the IBM devices and 3.7--12.7\,h old on Garnet.
 
 \subsection{Simulators}
 The noisy simulator is Qiskit Aer's density-matrix method with a noise model built from the stored snapshot of that session (\texttt{NoiseModel.from\_backend\_properties}): depolarizing gate error plus thermal relaxation over each gate's duration, and per-qubit readout error. IQM calibration data (randomized-benchmarking fidelities, $T_1$, echo $T_2$, readout assignment errors, gate durations) is rewritten into the same form, so both vendors use one recipe. IBM Heron calibration lists the measurement as a gate whose error equals the readout error; we drop that entry so readout error is applied once. Each simulation uses the transpiled circuit as submitted, the same shot count, and 20 seeded repetitions.
@@ -95,14 +95,17 @@ The primary metric is the Hellinger fidelity $F=\big(\sum_x \sqrt{p_x q_x}\big)^
 
 % ------------------------------------------------------------------
 \section{Results}
+All numbers below are over seven sessions, twelve circuits and three devices (252 runs). Intervals are bootstrap 95\% CIs.
 
 \subsection{RQ1: Prediction gap}
-\todo{main result in two or three sentences, with numbers and CIs from results/tables/rq1\_prediction\_gap.csv.}
+The calibration-based simulator over-predicts hardware fidelity on all three devices. Averaged over all 84 runs per device, the gap $F_{\mathrm{hw}}-F_{\mathrm{sim}}$ is $-0.087$ [$-0.110$, $-0.066$] on Kingston, $-0.114$ [$-0.141$, $-0.089$] on Marrakesh and $-0.085$ [$-0.109$, $-0.061$] on Garnet. Of the 36 device--circuit pairs, 27 have a gap whose CI lies below zero, 8 have a CI that contains zero, and one lies above zero: GHZ-3 on Garnet, $+0.03$ (Table~\ref{tab:gap}, Fig.~\ref{fig:main}).
+
+The gap grows with the number of two-qubit gates (Fig.~\ref{fig:twoq}): across the 36 pairs, Spearman's $\rho$ between the gap and the transpiled two-qubit gate count is $-0.73$ ($p<0.001$). GHZ-3/5 and BV-4/6, with at most four two-qubit gates, are within 0.07 of the simulator on every device. QFT-5, QFT-7 and Grover-4, with 76--201 two-qubit gates, miss by 0.13--0.30. Grover-5 (558--567 two-qubit gates) has a smaller gap on Garnet ($-0.03$) only because both hardware (0.04) and simulator (0.07) are near the fidelity of a fully mixed five-qubit output, $1/32\approx0.031$.
 
 \begin{figure}[t]
 \centering
 \fig{fig1_predicted_vs_observed}
-\caption{Predicted (calibration-based noisy simulator) vs.\ observed Hellinger fidelity, one point per circuit and session, by device. Dashed: $y=x$. \todo{n points}}
+\caption{Predicted (calibration-based noisy simulator) vs.\ observed Hellinger fidelity, one point per circuit and session (252 points), by device. Dashed: $y=x$.}
 \label{fig:main}
 \end{figure}
 
@@ -113,10 +116,14 @@ The primary metric is the Hellinger fidelity $F=\big(\sum_x \sqrt{p_x q_x}\big)^
 \label{fig:twoq}
 \end{figure}
 
-\todo{Table: gap per family and size with CIs (results/tables/rq1\_prediction\_gap.csv).}
+\input{tables/rq1_gap}
 
 \subsection{RQ2: Drift across sessions}
-\todo{CV per device, session tests, rank stability, calibration-drift correlation (results/tables/rq2\_*.csv).}
+The device ranking did not change: on fidelity at 2048 matched shots, Kingston ranked first, Marrakesh second and Garnet third in all seven sessions. A Friedman test over the 84 circuit--session blocks gives $\chi^2=101.2$, $p<0.001$, Kendall's $W=0.60$. Median pairwise differences are 0.037 (Kingston$-$Marrakesh), 0.077 (Marrakesh$-$Garnet) and 0.121 (Kingston$-$Garnet), all with $p_{\mathrm{Holm}}<0.001$ (Table~\ref{tab:tests}).
+
+How much results move between sessions differs by device (Fig.~\ref{fig:drift}). The median coefficient of variation across circuits is 0.022 on Kingston, 0.064 on Marrakesh and 0.120 on Garnet. The largest variation is on deep, low-fidelity circuits: QFT-7 has a CV of 0.68 on Garnet and 0.52 on Kingston, where its fidelity ranged from 0.001 to 0.50 across sessions, and Grover-5 has 0.45--0.49 on both IBM devices. With circuits as blocks, sessions differ on Kingston (Friedman $W=0.28$, $p_{\mathrm{Holm}}=0.005$) and Marrakesh ($W=0.39$, $p_{\mathrm{Holm}}<0.001$) but not on Garnet ($W=0.08$, $p_{\mathrm{Holm}}=0.47$). A Kruskal--Wallis test that pools circuits finds no session effect on any device ($p_{\mathrm{Holm}}=1.0$), because the spread between circuits is far larger than the spread between sessions.
+
+Calibration values explain little of this variation. Across all 252 runs, Spearman's $\rho$ between observed fidelity and the mean two-qubit gate error of the qubits used is $-0.29$ ($p<0.001$); for the mean readout error of the measured qubits it is $-0.04$ ($p=0.49$). Both correlations pool circuits of different size and layout, so they mix differences between qubit sets with drift over time.
 
 \begin{figure}[t]
 \centering
@@ -125,8 +132,10 @@ The primary metric is the Hellinger fidelity $F=\big(\sum_x \sqrt{p_x q_x}\big)^
 \label{fig:drift}
 \end{figure}
 
+\input{tables/tests}
+
 \subsection{C1: Predictive score}
-\todo{Spearman and leave-one-session-out MAE / $R^2$ for ESP, the simulator and the baselines (results/tables/c1\_score\_evaluation.csv).}
+Both calibration-based predictors order runs by fidelity well (Fig.~\ref{fig:esp}). Spearman's $\rho$ with observed fidelity is 0.91 for the noisy simulator and 0.88 for ESP, against $-0.83$ for the two-qubit gate count and $-0.79$ for depth times two-qubit count ($n=252$, all $p<0.001$). For prediction we fit observed fidelity as a linear function of each predictor and leave one session out (seven folds). The held-out mean absolute error and $R^2$ are 0.079 and 0.88 for the simulator, 0.085 and 0.85 for ESP, 0.143 and 0.62 for the two-qubit count, and 0.196 and 0.35 for depth times two-qubit count. ESP, a product of calibration numbers that needs no simulation, comes within 0.006 MAE of the full noisy simulator.
 
 \begin{figure}[t]
 \centering
@@ -136,12 +145,17 @@ The primary metric is the Hellinger fidelity $F=\big(\sum_x \sqrt{p_x q_x}\big)^
 \end{figure}
 
 \subsection{C2: Simulator correction}
-\todo{fitted scales per device and held-out gap before / after (results/tables/c2\_correction.csv); state plainly if it does not help.}
+We fit one scale factor for two-qubit gate error ($s_{2q}$, grid 0.5--6) and one for readout error ($s_{r}$, grid 0.5--3) per device on the first three sessions and test on the four later ones (48 runs per device). The fitted factors are $(s_{2q}, s_{r}) = (3.0, 1.25)$ for Kingston, $(4.0, 0.75)$ for Marrakesh and $(1.5, 1.0)$ for Garnet. On the held-out sessions the correction lowers the mean absolute gap from 0.082 to 0.042 on Kingston, from 0.111 to 0.054 on Marrakesh and from 0.110 to 0.063 on Garnet. The mean signed gap moves from $-0.080$, $-0.107$ and $-0.088$ to $+0.017$, $+0.005$ and $-0.009$, so factors fitted on the first three sessions (1--3 November) still removed most of the bias up to a month later. On the IBM devices the reported two-qubit error had to be scaled by 3--4 to match the hardware.
 
-\subsection{RQ3: Shots (if space allows)}
-\todo{shots needed for $\pm 0.02$ and the $1/\sqrt{N}$ comparison (results/tables/rq3\_shots\_summary.csv, Fig.~5).}
+\subsection{RQ3: Shots}
+The CI half-width of the fidelity falls as $N^{b}$ with $b$ between $-0.52$ and $-0.48$ for every device--circuit pair, close to the $1/\sqrt{N}$ law (Fig.~\ref{fig:shots}). Scaling from the largest shot count with $1/\sqrt{N}$, a half-width of $\pm0.02$ needs 377--2391 shots on the IBM devices (most for QFT-5 on Marrakesh) and 323--1909 on Garnet. At the shot counts used, the half-widths were 0.004--0.011 on IBM (8192 shots) and 0.008--0.019 on Garnet (2048 shots).
 
-\todo{Table: statistical tests with effect sizes and Holm-corrected p-values.}
+\begin{figure}[t]
+\centering
+\fig{fig5_shots}
+\caption{95\% CI half-width of the fidelity vs.\ shots, from seeded subsampling of the recorded counts.}
+\label{fig:shots}
+\end{figure}
 
 % ------------------------------------------------------------------
 \section{Discussion and Limitations}

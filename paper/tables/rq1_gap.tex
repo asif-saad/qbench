@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\caption{Prediction gap $F_{\mathrm{hw}}-F_{\mathrm{sim}}$ per circuit and device: mean over sessions with bootstrap 95\% CI, and the transpiled two-qubit gate count (median over sessions). Bold: CI excludes zero.}
+\label{tab:gap}
+\centering
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Circuit & \multicolumn{2}{c}{Kingston} & \multicolumn{2}{c}{Marrakesh} & \multicolumn{2}{c}{Garnet} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+ & 2q & gap [95\% CI] & 2q & gap [95\% CI] & 2q & gap [95\% CI] \\
+\midrule
+GHZ 3 & 2 & 0.00 [$-$0.01, 0.01] & 2 & $-$0.02 [$-$0.04, 0.01] & 2 & \textbf{0.03} [0.01, 0.05] \\
+GHZ 5 & 4 & $-$0.01 [$-$0.01, 0.00] & 4 & $-$0.02 [$-$0.05, 0.01] & 4 & 0.01 [$-$0.01, 0.02] \\
+GHZ 8 & 7 & \textbf{$-$0.02} [$-$0.03, $-$0.01] & 7 & $-$0.02 [$-$0.09, 0.04] & 7 & \textbf{$-$0.04} [$-$0.07, $-$0.02] \\
+BV 4 & 2 & \textbf{$-$0.03} [$-$0.04, $-$0.02] & 2 & \textbf{$-$0.04} [$-$0.06, $-$0.02] & 2 & \textbf{$-$0.06} [$-$0.15, 0.00] \\
+BV 6 & 3 & \textbf{$-$0.04} [$-$0.05, $-$0.03] & 3 & \textbf{$-$0.06} [$-$0.08, $-$0.04] & 3 & 0.01 [$-$0.03, 0.05] \\
+BV 8 & 11 & \textbf{$-$0.09} [$-$0.10, $-$0.07] & 11 & \textbf{$-$0.10} [$-$0.13, $-$0.07] & 8 & \textbf{$-$0.06} [$-$0.11, $-$0.01] \\
+Grover 3 & 48 & \textbf{$-$0.02} [$-$0.04, $-$0.01] & 48 & \textbf{$-$0.05} [$-$0.10, $-$0.01] & 45 & \textbf{$-$0.12} [$-$0.14, $-$0.09] \\
+Grover 4 & 135 & \textbf{$-$0.13} [$-$0.18, $-$0.09] & 135 & \textbf{$-$0.21} [$-$0.23, $-$0.19] & 135 & \textbf{$-$0.21} [$-$0.27, $-$0.13] \\
+Grover 5 & 558 & \textbf{$-$0.15} [$-$0.19, $-$0.11] & 558 & \textbf{$-$0.11} [$-$0.13, $-$0.08] & 567 & \textbf{$-$0.03} [$-$0.05, $-$0.01] \\
+QFT 3 & 24 & \textbf{$-$0.08} [$-$0.16, $-$0.04] & 24 & \textbf{$-$0.13} [$-$0.29, $-$0.05] & 24 & $-$0.06 [$-$0.13, 0.01] \\
+QFT 5 & 88 & \textbf{$-$0.19} [$-$0.25, $-$0.14] & 88 & \textbf{$-$0.30} [$-$0.34, $-$0.27] & 76 & \textbf{$-$0.22} [$-$0.27, $-$0.19] \\
+QFT 7 & 201 & \textbf{$-$0.29} [$-$0.41, $-$0.19] & 201 & \textbf{$-$0.30} [$-$0.33, $-$0.28] & 159 & \textbf{$-$0.26} [$-$0.31, $-$0.22] \\
+\bottomrule
+\end{tabular}
+\end{table*}

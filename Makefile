@@ -16,8 +16,9 @@ mock:
 	done
 	$(PY) scripts/analyze.py --mock
 
-# Copies the current figures from results/ and builds paper/main.pdf.
+# Regenerates paper numbers/tables, copies the current figures from results/, builds paper/main.pdf.
 paper:
+	$(PY) scripts/paper_numbers.py > /dev/null
 	mkdir -p paper/figures
 	cp results/figures/*.pdf paper/figures/
 	cd paper && latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex

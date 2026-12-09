@@ -1,0 +1,24 @@
+\begin{table}[t]
+\caption{Statistical tests. Sessions: per device, across sessions (Friedman with circuits as blocks). Devices: fidelity at 2048 matched shots, (circuit, session) as blocks; post hoc Wilcoxon signed-rank. K--W: Kruskal--Wallis. Holm correction across the three devices for each session test, and across the three pairs post hoc.}
+\label{tab:tests}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Comparison & Test & Stat. & $p_{\mathrm{Holm}}$ & Effect \\
+\midrule
+Sessions, Kingston & K--W & 1.1 & 1.000 & $\varepsilon^2$ = 0.01 \\
+Sessions, Kingston & Friedman & 20.5 & 0.005 & $W$ = 0.28 \\
+Sessions, Marrakesh & K--W & 2.7 & 1.000 & $\varepsilon^2$ = 0.03 \\
+Sessions, Marrakesh & Friedman & 27.9 & $<$0.001 & $W$ = 0.39 \\
+Sessions, Garnet & K--W & 0.8 & 1.000 & $\varepsilon^2$ = 0.01 \\
+Sessions, Garnet & Friedman & 5.6 & 0.469 & $W$ = 0.08 \\
+\midrule
+Devices (3) & Friedman & 101.2 & $<$0.001 & $W$ = 0.60 \\
+Kingston vs Marrakesh & Wilcoxon & 208 & $<$0.001 & $r$ = 0.88 \\
+Kingston vs Garnet & Wilcoxon & 60 & $<$0.001 & $r$ = 0.97 \\
+Marrakesh vs Garnet & Wilcoxon & 344 & $<$0.001 & $r$ = 0.81 \\
+\bottomrule
+\end{tabular}
+\end{table}
