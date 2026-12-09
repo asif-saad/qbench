@@ -1,4 +1,4 @@
-"""Statistics (SPEC.md §10): bootstrap CIs, non-parametric tests, effect sizes, Holm.
+"""Statistics: bootstrap CIs, non-parametric tests, effect sizes, Holm.
 
 Bootstrap: percentile intervals with 10,000 resamples by default. Percentile was
 chosen over BCa because BCa's jackknife acceleration is unstable for the very

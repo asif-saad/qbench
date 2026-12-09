@@ -1,4 +1,4 @@
-"""Pilot: measure QPU seconds per job on each real device (SPEC.md §7 step 1).
+"""Pilot: measure QPU seconds per job on each real device.
 
 Two jobs per device (config `pilot`: same circuits, two shot counts). From the two
 measured costs it fits seconds = per_job_s + per_shot_s * total_shots and prints

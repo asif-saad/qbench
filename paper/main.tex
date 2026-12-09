@@ -1,4 +1,4 @@
-% qbench paper skeleton (SPEC.md §12). IEEEtran conference mode, 4-6 pages.
+% qbench paper. IEEEtran conference mode, 4-6 pages.
 % Every number in Results must come from a file in results/; until then use \todo{}.
 % Citations: only real, verified references in refs.bib; placeholders as \todo{cite: ...}.
 \documentclass[conference]{IEEEtran}
@@ -46,7 +46,7 @@ Contributions:
   \item RQ2: the device ranking held in all seven sessions; session-to-session variation is significant on both IBM devices and only weakly linked to calibration values.
   \item C1: the estimated success probability (ESP), computed from calibration alone, predicts held-out fidelity nearly as well as the full simulator and far better than gate-count baselines.
   \item C2: two error-rate scale factors per device, fitted on the first three sessions, roughly halve the simulator's error on the four later sessions.
-  \item An open dataset of raw counts with the calibration snapshot of every job, and the code to reproduce all results \todo{repository / DOI}.
+  \item An open dataset of raw counts with the calibration snapshot of every job, and the code to reproduce all results.
 \end{itemize}
 
 % ------------------------------------------------------------------
@@ -166,7 +166,7 @@ The CI half-width of the fidelity falls as $N^{b}$ with $b$ between $-0.52$ and 
 On two IBM Heron processors and IQM Garnet, a simulator built from each job's own calibration ranked circuits and devices well but over-predicted fidelity, by up to 0.30 on deep circuits. Device rankings were stable across seven sessions while absolute results drifted, mostly in ways the calibration did not show. A calibration-only score predicted nearly as well as simulation, and a two-parameter correction fitted early in the study still roughly halved the simulator's error a month later. The raw counts and calibration snapshots are released so that these results can be checked and extended.
 
 \section*{Data and Code Availability}
-Raw job records (counts, transpiled circuits, layouts, calibration snapshots, timestamps), processed tables and all code are available at \todo{repository URL and Zenodo DOI}.
+Raw job records (counts, transpiled circuits, layouts, calibration snapshots, timestamps), processed tables and all code are available at \url{https://github.com/asif-saad/qbench}.
 
 \bibliographystyle{IEEEtran}
 \bibliography{refs}

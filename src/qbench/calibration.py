@@ -1,4 +1,4 @@
-"""Calibration snapshots: capture at run time, normalise across providers (SPEC.md §7-8).
+"""Calibration snapshots: capture at run time, normalise across providers.
 
 The raw snapshot (provider format, stored verbatim in each job record) is the
 source of truth. `normalize` reduces it to one provider-independent form used by
@@ -11,7 +11,7 @@ the ESP score and the IQM noise model:
      "pair_durations": {"<a>__<b>": two-qubit gate duration in s}}
     Per-qubit entries also carry sq_duration_s and readout_duration_s.
 
-Field choices (PROGRESS.md, 2026-10-31):
+Field choices (2026-10-31):
 - IBM: T1/T2 converted from us to s; sq_error = `sx` gate_error; pairs = `cz`
   gate_error (identical in both directions on the snapshots checked).
 - IQM: readout = `metrics.ssro.measure.constant` without heralding (what a plain

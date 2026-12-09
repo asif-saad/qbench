@@ -4,7 +4,7 @@
   python scripts/analyze.py --mock   # mock data: data/mock/raw -> data/mock/{processed,results}
 
 Real-data runs refuse to continue if any row is mock, so mock numbers can never
-reach results/ (SPEC.md §2).
+reach results/.
 """
 
 from __future__ import annotations

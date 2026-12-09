@@ -4,7 +4,10 @@ Benchmark and drift study. Twelve well-known circuits (GHZ, Bernstein-Vazirani,
 Grover, QFT round-trip; three sizes each) run on IBM Heron (`ibm_marrakesh`,
 `ibm_kingston`) and IQM Garnet in several sessions. Each run is compared with
 the ideal distribution and with a noisy simulator built from the calibration
-snapshot taken just before submission. The full specification is in `SPEC.md`.
+snapshot taken just before submission.
+
+**Dataset:** 7 sessions (1 Nov -- 5 Dec 2026) x 3 devices x 12 circuits = 252 runs;
+8192 shots per circuit on IBM, 2048 on IQM. Paper source: `paper/` (`make paper`).
 
 ## Setup
 
@@ -23,7 +26,7 @@ Only the data-collection scripts need tokens. Analysis runs offline from `data/r
 
 ```
 make analyze      # data/raw -> data/processed -> results/tables, results/figures
-make paper        # copy figures, build paper/main.pdf (needs LaTeX with IEEEtran)
+make paper        # paper numbers and tables, copy figures, build paper/main.pdf (needs LaTeX with IEEEtran)
 ```
 
 `scripts/analyze.py` reads every valid raw record and builds the tidy table
@@ -49,6 +52,7 @@ guard refuses submissions over the remaining free-tier allowance.
 python scripts/pilot.py                      # QPU seconds per job (dry run)
 python scripts/submit_session.py --session-id S02 --session-index 2 --devices ibm_kingston
 python scripts/resume_pending.py [device]    # finish submitted jobs whose results were not saved
+scripts/run_session.sh S08 8 [--confirm]     # all devices in parallel, then the analysis
 ```
 
 Raw records (`data/raw/<session>__<device>__<job id>.json`) hold the counts, the
@@ -69,4 +73,8 @@ Mock data carries `is_mock=true` and lives in `data/mock/` (git-ignored).
 `config/` (experiment and device settings, seeds), `src/qbench/` (library),
 `scripts/` (entry points), `data/raw/` (immutable records), `data/reference/`
 (one-off calibration and transpile references, not experiment data), `results/`,
-`paper/`, `tests/`. Decisions and the run log are in `PROGRESS.md`.
+`paper/`, `tests/`.
+
+## License and citation
+
+Code: MIT (`LICENSE`). Data in `data/` and `results/`: CC BY 4.0. To cite, see `CITATION.cff`.

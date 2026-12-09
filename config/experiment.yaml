@@ -1,5 +1,5 @@
 # Experiment configuration. Changing anything here after data collection has
-# started is a protocol change: record it in PROGRESS.md (Decisions).
+# started is a protocol change: record it in the run log.
 #
 # Bitstring convention: all bitstrings use Qiskit's counts order, i.e. the
 # rightmost character is classical bit 0 (= logical qubit 0).
@@ -45,7 +45,7 @@ circuits:
       5: "10110"
       7: "1011001"
 
-# Pilot (SPEC.md §7 step 1): two jobs per device at different shot counts, so the
+# Pilot: two jobs per device at different shot counts, so the
 # per-job overhead and per-shot cost can be separated. Records go to data/raw/pilot/
 # (counted in the budget ledger, excluded from the study's sessions).
 pilot:

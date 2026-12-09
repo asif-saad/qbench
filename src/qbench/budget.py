@@ -1,4 +1,4 @@
-"""QPU budget guard (SPEC.md §7 step 4).
+"""QPU budget guard.
 
 A real submission is refused when
 - the device has no cost estimate yet (filled in config/devices.yaml from the pilot),

@@ -1,8 +1,8 @@
-"""Provider adapters behind one interface (SPEC.md §5).
+"""Provider adapters behind one interface.
 
 Adapters: IBM (Qiskit Runtime SamplerV2), IQM (Resonance via iqm-client), and
 local mocks (IBM fake backends via SamplerV2 local mode, IQM fake Garnet).
-Open Quantum was dropped (PROGRESS.md, 2026-10-31) and has no adapter.
+Open Quantum was dropped (2026-10-31) and has no adapter.
 
 Only `submit` on a real adapter spends QPU time; it refuses unless called with
 ``confirm=True``. Everything else (backend lookup, transpilation, calibration

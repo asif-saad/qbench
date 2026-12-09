@@ -1,4 +1,4 @@
-"""Ideal and calibration-based noisy simulation (SPEC.md §8).
+"""Ideal and calibration-based noisy simulation.
 
 Both providers get the same noise-model recipe: Aer's
 `NoiseModel.from_backend_properties` (gate error as depolarizing + thermal

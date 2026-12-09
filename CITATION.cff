@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "qbench: Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions"
+authors:
+  - family-names: Saad
+    given-names: Asif Mohammed
+    affiliation: "Department of Computer Science, Tulane University"
+repository-code: "https://github.com/asif-saad/qbench"
+license: MIT
+date-released: 2026-12-09

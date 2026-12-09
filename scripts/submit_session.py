@@ -1,4 +1,4 @@
-"""Run one session: the circuit set on each device, one job per device (SPEC.md §7).
+"""Run one session: the circuit set on each device, one job per device.
 
 Dry-run by default: prints the plan and cost estimate and submits nothing.
   --mock      run on the enabled mock devices (local simulators, is_mock=true)

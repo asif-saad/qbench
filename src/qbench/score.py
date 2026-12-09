@@ -1,4 +1,4 @@
-"""Estimated success probability (ESP) and baseline predictors (SPEC.md §10, C1).
+"""Estimated success probability (ESP) and baseline predictors.
 
 ESP = prod over gates (1 - gate error) * prod over measured qubits (1 - readout error),
 from the session's calibration snapshot and the transpiled circuit as submitted.

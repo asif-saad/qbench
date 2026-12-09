@@ -1,4 +1,4 @@
-"""Paper figures (SPEC.md §11): vector PDF at IEEE column width.
+"""Paper figures: vector PDF at IEEE column width.
 
 Colour follows the device, never its rank: each device keeps one categorical slot
 in every figure (validated three-slot palette; 3 series max), and each device also

@@ -1,4 +1,4 @@
-"""Submit one job per (session, device) and write its immutable raw record (SPEC.md §7).
+"""Submit one job per (session, device) and write its immutable raw record.
 
 One JSON file per job. Circuits are batched into a single job, so the file holds
 the job-level fields and calibration snapshot once, plus a `circuits` list with
@@ -179,7 +179,7 @@ def _complete(adapter: BackendAdapter, job, partial: dict, out_dir: Path,
 
 
 def validate_record(record: dict) -> list[str]:
-    """Problems with a raw record (empty list = valid). SPEC.md §13 checks plus schema."""
+    """Problems with a raw record (empty list = valid). Required-field checks plus schema."""
     errs = [f"missing job field {k}" for k in JOB_FIELDS if k not in record]
     if errs:
         return errs

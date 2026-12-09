@@ -1,4 +1,4 @@
-"""Analyses on the tidy table (SPEC.md §10): RQ1 gap, RQ2 drift, C1 score evaluation.
+"""Analyses on the tidy table: RQ1 gap, RQ2 drift, C1 score evaluation.
 
 Every function takes the processed DataFrame (one row per job x circuit) and
 returns a DataFrame ready to save as a table. Sample sizes are always included.
@@ -60,7 +60,7 @@ def _session_matrix(g: pd.DataFrame) -> pd.DataFrame:
 def session_tests(df: pd.DataFrame) -> pd.DataFrame:
     """RQ2: per device, do sessions differ?
 
-    - Kruskal-Wallis with sessions as groups (circuits pooled), as SPEC.md states.
+    - Kruskal-Wallis with sessions as groups (circuits pooled), as planned.
     - Friedman with circuits as blocks and sessions as treatments (preferred: it
       removes the large between-circuit differences); only with >= 3 sessions.
     Holm correction within each test family across devices.

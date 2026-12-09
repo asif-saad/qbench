@@ -1,4 +1,4 @@
-"""Distribution metrics (SPEC.md §9).
+"""Distribution metrics.
 
 Hellinger fidelity uses Qiskit's definition, F = (sum_x sqrt(p_x q_x))^2
 (`qiskit.quantum_info.hellinger_fidelity`), so values are comparable with the

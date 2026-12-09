@@ -1,4 +1,4 @@
-"""Ideal outputs of every benchmark circuit match SPEC.md §6."""
+"""Ideal outputs of every benchmark circuit match the expected distributions."""
 
 from pathlib import Path
 

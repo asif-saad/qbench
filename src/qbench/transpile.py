@@ -1,4 +1,4 @@
-"""Fixed transpilation settings and transpiled-circuit statistics (SPEC.md §7).
+"""Fixed transpilation settings and transpiled-circuit statistics.
 
 Every device, IBM and IQM alike, uses the same preset pass manager
 (optimization level and seed from config/experiment.yaml).

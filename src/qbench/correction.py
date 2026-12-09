@@ -1,4 +1,4 @@
-"""Simulator correction by error-rate scaling (SPEC.md §10, C2).
+"""Simulator correction by error-rate scaling.
 
 The noisy simulator is rerun with every two-qubit gate error multiplied by
 `s_2q` and every readout error (P(1|0), P(0|1)) by `s_ro`. Per device, the pair

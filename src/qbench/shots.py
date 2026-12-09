@@ -1,7 +1,7 @@
-"""Shot-count analysis by resampling stored counts (SPEC.md §10, RQ3), and the
+"""Shot-count analysis by resampling stored counts, and the
 matched-shot fidelity used for cross-vendor comparisons. No extra QPU time.
 
-- `matched_fidelity`: IBM runs 8192 shots, Garnet 2048 (PROGRESS.md, option A).
+- `matched_fidelity`: IBM runs 8192 shots, Garnet 2048.
   Hellinger fidelity from finite shots depends on the shot count, so cross-device
   comparisons use the mean fidelity over seeded subsamples of `n` shots drawn
   without replacement from the stored counts (multivariate hypergeometric).
