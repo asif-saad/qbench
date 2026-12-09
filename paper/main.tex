@@ -19,15 +19,15 @@
 
 \begin{document}
 
-\title{\todo{title}: Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions}
+\title{Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions}
 
-\author{\IEEEauthorblockN{\todo{author}}
-\IEEEauthorblockA{\todo{affiliation}\\ \todo{email}}}
+\author{\IEEEauthorblockN{Asif Mohammed Saad}
+\IEEEauthorblockA{Department of Computer Science, Tulane University\\ New Orleans, LA, USA\\ asaad2@tulane.edu}}
 
 \maketitle
 
 \begin{abstract}
-\todo{abstract, written last: question, setup in one sentence (devices, circuits, sessions), three headline results with numbers and CIs, data/code availability.}
+Calibration-based noisy simulators are a common way to predict how a circuit will run on quantum hardware. We test that prediction on two IBM Heron processors and IQM Garnet, running twelve circuits from four families (GHZ, Bernstein--Vazirani, Grover, QFT round trip) in seven sessions over five weeks and simulating every job with the calibration captured at submission. The simulator over-predicts fidelity on all three devices, by 0.085 to 0.114 on average (95\% CIs exclude zero), and the gap grows with two-qubit gate count, reaching 0.30 on QFT circuits. The device ranking was the same in every session, while session-to-session variation was significant on both IBM devices and only weakly related to calibration values. The estimated success probability, computed from calibration alone, predicts held-out fidelity nearly as well as the simulator (mean absolute error 0.085 vs.\ 0.079), and rescaling two error rates per device, fitted on the first three sessions, roughly halves the simulator's error on the four later ones. Raw data and code are openly available.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -36,16 +36,16 @@ quantum computing, benchmarking, noise models, calibration drift
 
 % ------------------------------------------------------------------
 \section{Introduction}
-\todo{the problem: calibration-based noisy simulators are used to predict how circuits will run on hardware; how well they do, and how stable hardware results are over time, is rarely measured on several vendors at once.}
+Before running a circuit on a quantum processor, users often simulate it with a noise model built from the device's published calibration: gate errors, readout errors and coherence times. Such simulators guide circuit design, compilation and the choice of device. How closely they match the hardware, and whether that match holds from one day to the next, is rarely measured on devices from more than one vendor at once.
 
-\todo{the gap this paper addresses, with citations to prior benchmarking and noise-model validation work.}
+Cross-platform benchmarks compare devices with each other~\cite{linke2017comparison,murali2019fullstack,tomesh2022supermarq,li2023qasmbench,lubinski2023application}; noise-model studies compare a simulator with one device~\cite{georgopoulos2021modelling}; drift studies follow one device over time~\cite{proctor2020drift,dasgupta2020stability}. Proctor et al.\ found that error rates measured with random circuits do not predict the performance of structured programs~\cite{proctor2022measuring}. We combine these views: on three devices from two vendors we run the same circuits in seven sessions and simulate every job with the calibration recorded at submission.
 
 Contributions:
 \begin{itemize}
-  \item \todo{RQ1: where the calibration-based simulator matches hardware and where it breaks down, by circuit family, width and depth.}
-  \item \todo{RQ2: session-to-session variation on each device and whether the device ranking changes.}
-  \item \todo{C1: a calibration-only score (ESP) evaluated as a predictor of observed fidelity, against simple baselines.}
-  \item \todo{C2: a two-parameter error-rate correction of the simulator, tested on held-out later sessions.}
+  \item RQ1: the simulator over-predicts fidelity on all three devices (mean gap $-0.085$ to $-0.114$); the gap is small for circuits with few two-qubit gates and reaches 0.30 on deep QFT circuits.
+  \item RQ2: the device ranking held in all seven sessions; session-to-session variation is significant on both IBM devices and only weakly linked to calibration values.
+  \item C1: the estimated success probability (ESP), computed from calibration alone, predicts held-out fidelity nearly as well as the full simulator and far better than gate-count baselines.
+  \item C2: two error-rate scale factors per device, fitted on the first three sessions, roughly halve the simulator's error on the four later sessions.
   \item An open dataset of raw counts with the calibration snapshot of every job, and the code to reproduce all results \todo{repository / DOI}.
 \end{itemize}
 
@@ -62,10 +62,10 @@ Contributions:
 \section{Setup}
 
 \subsection{Devices}
-Two IBM Heron r2 processors (\texttt{ibm\_marrakesh}, \texttt{ibm\_kingston}; 156 qubits, heavy-hex coupling, native two-qubit gate CZ) accessed through the IBM Quantum Open Plan, and IQM Garnet (20 qubits, square lattice, native gates PRX and CZ) accessed through IQM Resonance. All runs used free-tier allowances (IBM: 600\,s of QPU time per rolling 28 days; IQM: 30 credits per month). \todo{one sentence on why trapped-ion devices were not included (free-tier reach).}
+Two IBM Heron r2 processors (\texttt{ibm\_marrakesh}, \texttt{ibm\_kingston}; 156 qubits, heavy-hex coupling, native two-qubit gate CZ) accessed through the IBM Quantum Open Plan, and IQM Garnet (20 qubits, square lattice, native gates PRX and CZ) accessed through IQM Resonance. All runs used free-tier allowances (IBM: 600\,s of QPU time per rolling 28 days; IQM: 30 credits per month). Trapped-ion devices were not included: the access available to us would have covered a single short session, too little for a drift study.
 
 \subsection{Circuits}
-Four families at three sizes each (Table~\ref{tab:setup}): GHZ (Hadamard plus a linear CNOT chain), Bernstein--Vazirani with a fixed secret (size includes the ancilla), Grover with a fixed marked state and the optimal number of iterations, and a QFT round trip (fixed basis state, QFT, inverse QFT), which turns the noise-insensitive uniform output of a plain QFT into a deterministic one. Ideal distributions come from exact statevector simulation. \todo{one sentence on why these circuits (well known, known ideal output, span of depth and two-qubit count).}
+Four families at three sizes each (Table~\ref{tab:setup}): GHZ (Hadamard plus a linear CNOT chain), Bernstein--Vazirani with a fixed secret (size includes the ancilla), Grover with a fixed marked state and the optimal number of iterations, and a QFT round trip (fixed basis state, QFT, inverse QFT), which turns the noise-insensitive uniform output of a plain QFT into a deterministic one. Ideal distributions come from exact statevector simulation. These are standard benchmarks with a known ideal output, and together they span 2 to 567 two-qubit gates after transpilation.
 
 \begin{table}[t]
 \caption{Experimental setup}
@@ -159,11 +159,11 @@ The CI half-width of the fidelity falls as $N^{b}$ with $b$ between $-0.52$ and 
 
 % ------------------------------------------------------------------
 \section{Discussion and Limitations}
-\todo{what the results imply for using calibration-based simulators.}
-\todo{limitations: snapshot of one month and specific device versions; small number of sessions; free-tier shot budget on IQM; one transpilation setting.}
+\textit{Implications.} A calibration-based simulator is a good guide to the ordering of circuits and devices (Spearman 0.91) but an optimistic one in absolute terms: for the deep circuits here, hardware came in 0.13--0.30 below the prediction. Because the bias has a consistent sign, rescaling two error rates on a few early sessions removes most of it for at least a month. The fitted two-qubit factors of 3--4 on the IBM devices suggest that the noise model lacks error sources that grow with circuit depth, such as crosstalk between simultaneous gates; we did not test this. ESP gives nearly the same predictive power as full simulation at negligible cost, so it is a reasonable first filter for choosing devices or layouts. The device ranking was stable, so one session was enough to rank these three devices, but deep circuits moved by up to 0.5 in fidelity between sessions (QFT-7 on Kingston), so single-session numbers for such circuits should be read with that spread in mind.
+\textit{Limitations.} The study covers seven sessions over five weeks on three specific devices; other processors, firmware or calibration procedures may behave differently. Garnet ran 2048 shots against 8192 on IBM because of its smaller free allowance; cross-vendor comparisons use matched 2048-shot subsamples. We used one transpilation setting, and other settings change two-qubit counts and with them the gaps. Calibration was captured at submission, not at execution; most jobs waited seconds, but one waited 5.5\,h. The correction factors absorb all simulator approximations, including the conversion of IQM calibration data into the IBM format, so they do not measure any single physical error. The calibration--fidelity correlations pool circuits of different size and layout.
 
 \section{Conclusion}
-\todo{a few lines.}
+On two IBM Heron processors and IQM Garnet, a simulator built from each job's own calibration ranked circuits and devices well but over-predicted fidelity, by up to 0.30 on deep circuits. Device rankings were stable across seven sessions while absolute results drifted, mostly in ways the calibration did not show. A calibration-only score predicted nearly as well as simulation, and a two-parameter correction fitted early in the study still roughly halved the simulator's error a month later. The raw counts and calibration snapshots are released so that these results can be checked and extended.
 
 \section*{Data and Code Availability}
 Raw job records (counts, transpiled circuits, layouts, calibration snapshots, timestamps), processed tables and all code are available at \todo{repository URL and Zenodo DOI}.
